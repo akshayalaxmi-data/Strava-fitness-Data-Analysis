@@ -37,3 +37,6 @@ Analyzed daily activity and calorie burn.
 Compared sleep duration with time spent in bed.
 Monitored weight and BMI trends.
 Created interactive dashboards for better data exploration.
+
+🚀 Conclusion
+This project demonstrates how Python, MySQL, and Power BI can be combined to clean, analyze, and visualize fitness data, helping generate meaningful health and activity insights.
